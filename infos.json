@@ -1,0 +1,12 @@
+{
+    "displayName" : "Boot Info",
+    "author" : ["Haroon Rasheed"],
+    "contributor" : [],
+    "supportedAgent" : ["Windows","Linux","MacOS"],
+    "version" : "1.0",
+    "licence" : "GPLv2",
+    "description" : 
+        {
+            "en" : "A plugin to read boot info"
+        }
+}
